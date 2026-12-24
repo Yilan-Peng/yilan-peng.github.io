@@ -1,0 +1,96 @@
+
+---
+title: "Projects"
+---
+
+## Selected Research and Academic Projects
+
+The following projects reflect my interdisciplinary background in statistical analysis, data analytics, and computer science.
+
+---
+
+## Behavioral and Demographic Determinants of Tobacco Use Among U.S. Young Adults
+
+**Course-Based Project | Clark University**
+
+*March – May 2023*
+
+### Project Overview
+
+This project examined demographic and behavioral patterns of tobacco consumption among young adults in the United States, using national tobacco survey data.
+
+### Methods and Contributions
+
+- Developed a multi-source data integration workflow using SQL and Tableau Prep.
+- Worked with survey data drawn from a source database exceeding 1 TB.
+- Formulated hypotheses regarding demographic and behavioral predictors of tobacco consumption and product substitution.
+- Conducted cohort-based stratification and temporal trend analyses.
+- Examined age-specific patterns of tobacco use and alternative tobacco product adoption.
+
+
+### Tools and Methods
+
+::: {.method-tags}
+[SQL]{.method-tag}
+[Tableau Prep]{.method-tag}
+[Data Integration]{.method-tag}
+[Stratified Analysis]{.method-tag}
+[Trend Analysis]{.method-tag}
+:::
+
+
+---
+
+## Analyzing Sector and Regional Disparities in H-1B Visa Applications
+
+**Independent Research Project | Clark University**
+
+*October – December 2023*
+
+### Project Overview
+
+This independent research project investigated sectoral and geographic disparities in H-1B visa applications, with an emphasis on labor mobility, wage structures, and employer concentration.
+
+### Methods and Contributions
+
+- Analyzed more than 500,000 H-1B visa records.
+- Applied data normalization, aggregation, and clustering techniques.
+- Investigated geographic and sectoral patterns in wage structures and employer concentration.
+- Developed an interactive Tableau dashboard for hypothesis-driven data exploration.
+- Interpreted findings within a labor economics and regulatory policy context.
+
+### Tools and Methods
+
+[Data Preprocessing]{.method-tag}
+[Clustering]{.method-tag}
+[Exploratory Data Analysis]{.method-tag}
+[Tableau]{.method-tag}
+[Data Visualization]{.method-tag}
+
+---
+
+## Modeling Social Media Engagement with Regularized Regression
+
+**Course-Based Research Project | Clark University**
+
+*October – December 2022*
+
+### Project Overview
+
+This project investigated factors associated with social media engagement and evaluated regression-based approaches for engagement prediction.
+
+### Methods and Contributions
+
+- Analyzed more than 100,000 Instagram post records.
+- Developed data preprocessing and feature engineering workflows.
+- Compared ordinary least squares, ridge regression, and robust regression models.
+- Evaluated model performance and sensitivity to noise and multicollinearity.
+- Interpreted regression coefficients to examine factors associated with user engagement.
+
+### Tools and Methods
+
+[OLS]{.method-tag}
+[Ridge Regression]{.method-tag}
+[Robust Regression]{.method-tag}
+[Feature Engineering]{.method-tag}
+[Model Evaluation]{.method-tag}

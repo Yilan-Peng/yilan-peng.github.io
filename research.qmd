@@ -1,0 +1,59 @@
+
+---
+title: "Research"
+---
+
+## Research Overview
+
+My research interests center on statistical methodology for analyzing complex observational data, with particular emphasis on incomplete data, uncertainty, and measurement challenges.
+
+I am interested in developing a deeper understanding of statistical methods that support reliable inference and their applications in biostatistics, epidemiology, and public health.
+
+## Statistical Methodology
+
+### Missing Data and Selection Bias
+
+- Missing data mechanisms, including missing not at random (MNAR)
+- Nonresponse and selection bias
+- Sensitivity analysis
+- Statistical inference with incomplete data
+
+### Bayesian Hierarchical Modeling
+
+- Hierarchical statistical models
+- Bayesian inference
+- Uncertainty quantification
+- Modeling heterogeneous populations
+
+### Record Linkage and Measurement Error
+
+- Statistical record linkage
+- Linkage uncertainty
+- Measurement error
+- Inference with imperfectly observed data
+
+### Causal Inference
+
+- Causal inference with observational data
+- Confounding and selection mechanisms
+- Heterogeneous treatment effects
+
+### Spatiotemporal Modeling
+
+- Spatial and temporal dependence
+- Statistical modeling of geographically distributed data
+- Population-level variation
+
+## Application Areas
+
+- Biostatistics
+- Epidemiology
+- Public health
+- Observational data analysis
+- Population health research
+
+## Research Collaboration
+
+I am interested in opportunities to contribute to collaborative research involving statistical methodology, data analysis, and reproducible research.
+
+I welcome inquiries regarding research collaborations and research assistantship opportunities.

@@ -1,0 +1,51 @@
+
+---
+title: "Yilan Peng"
+subtitle: "Ph.D. Student in Statistics<br>University of Connecticut"
+about:
+  template: trestles
+  image: assets/images/Profile.JPG
+  image-shape: rounded
+  image-width: 150px
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/Yilan-Peng
+    - icon: envelope
+      text: Email
+      href: mailto:yilan.peng@uconn.edu
+    - icon: file-earmark-person
+      text: CV
+      href: cv.qmd
+---
+
+## About Me
+
+I am a Ph.D. student in Statistics at the University of Connecticut, with an interdisciplinary background in computer science and data analytics.
+
+My research interests focus on statistical methodology and its applications to observational data, biostatistics, epidemiology, and public health.
+
+I am particularly interested in developing and applying statistical methods to address challenges arising from incomplete, heterogeneous, and imperfectly measured data.
+
+## Research Interests
+
+- Missing data, nonresponse, and selection bias
+- Bayesian hierarchical modeling
+- Uncertainty quantification
+- Record linkage and measurement error
+- Causal inference and heterogeneous treatment effects
+- Spatiotemporal modeling
+
+## Education
+
+**University of Connecticut**  
+Ph.D. in Statistics | 2026–Present
+
+**Clark University**  
+M.S. in Data Analytics | 2021–2023
+
+**Guilin Institute of Information Technology**  
+B.Eng. in Computer Science and Technology | 2018–2020
+
+**Guilin University of Aerospace Technology**  
+Junior College Diploma in Computer Applications Technology | 2015–2018

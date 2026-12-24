@@ -1,0 +1,28 @@
+
+---
+title: "Curriculum Vitae"
+page-layout: full
+toc: false
+---
+
+My curriculum vitae provides an overview of my academic background, research interests, research and academic projects, statistical and technical skills, and honors.
+
+::: {.cv-actions}
+
+[{{< bi download >}} Download CV (PDF)](assets/documents/Yilan Peng CV.pdf){.btn .btn-primary download="Yilan Peng CV.pdf"}
+
+[{{< bi box-arrow-up-right >}} Open PDF in New Tab](assets/documents/Yilan Peng CV.pdf){.btn .btn-outline-secondary target="_blank" rel="noopener noreferrer"}
+
+:::
+
+---
+
+```{=html}
+<iframe
+  src="assets/documents/Yilan Peng CV.pdf"
+  width="100%"
+  height="1100"
+  title="Yilan Peng - Curriculum Vitae"
+  style="border: 1px solid #dee2e6; border-radius: 6px;">
+</iframe>
+```

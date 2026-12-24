@@ -1,0 +1,53 @@
+
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - research.qmd
+    - projects.qmd
+    - cv.qmd
+    - contact.qmd
+
+website:
+  title: "Yilan Peng"
+  description: "Ph.D. Student in Statistics at the University of Connecticut"
+  site-url: https://yilan-peng.github.io
+  repo-url: https://github.com/Yilan-Peng/yilan-peng.github.io
+  search: true
+
+  navbar:
+    background: "#10263E"
+    foreground: "#FFFFFF"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: projects.qmd
+        text: Projects
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: github
+        href: https://github.com/Yilan-Peng
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:yilan.peng@uconn.edu
+        aria-label: Email
+
+  page-footer:
+    left: "© 2026 Yilan Peng"
+    right: "Built with [Quarto](https://quarto.org/)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    lang: en
+
+execute:
+  freeze: auto
