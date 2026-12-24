@@ -1,0 +1,107 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "The following projects reflect my interdisciplinary background in statistical analysis, data analytics, and computer science."
+  },
+  {
+    "objectID": "projects.html#selected-research-and-academic-projects",
+    "href": "projects.html#selected-research-and-academic-projects",
+    "title": "Projects",
+    "section": "",
+    "text": "The following projects reflect my interdisciplinary background in statistical analysis, data analytics, and computer science."
+  },
+  {
+    "objectID": "projects.html#behavioral-and-demographic-determinants-of-tobacco-use-among-u.s.-young-adults",
+    "href": "projects.html#behavioral-and-demographic-determinants-of-tobacco-use-among-u.s.-young-adults",
+    "title": "Projects",
+    "section": "Behavioral and Demographic Determinants of Tobacco Use Among U.S. Young Adults",
+    "text": "Behavioral and Demographic Determinants of Tobacco Use Among U.S. Young Adults\nCourse-Based Project | Clark University\nMarch – May 2023\n\nProject Overview\nThis project examined demographic and behavioral patterns of tobacco consumption among young adults in the United States, using national tobacco survey data.\n\n\nMethods and Contributions\n\nDeveloped a multi-source data integration workflow using SQL and Tableau Prep.\nWorked with survey data drawn from a source database exceeding 1 TB.\nFormulated hypotheses regarding demographic and behavioral predictors of tobacco consumption and product substitution.\nConducted cohort-based stratification and temporal trend analyses.\nExamined age-specific patterns of tobacco use and alternative tobacco product adoption.\n\n\n\nTools and Methods\n\nSQL Tableau Prep Data Integration Stratified Analysis Trend Analysis"
+  },
+  {
+    "objectID": "projects.html#analyzing-sector-and-regional-disparities-in-h-1b-visa-applications",
+    "href": "projects.html#analyzing-sector-and-regional-disparities-in-h-1b-visa-applications",
+    "title": "Projects",
+    "section": "Analyzing Sector and Regional Disparities in H-1B Visa Applications",
+    "text": "Analyzing Sector and Regional Disparities in H-1B Visa Applications\nIndependent Research Project | Clark University\nOctober – December 2023\n\nProject Overview\nThis independent research project investigated sectoral and geographic disparities in H-1B visa applications, with an emphasis on labor mobility, wage structures, and employer concentration.\n\n\nMethods and Contributions\n\nAnalyzed more than 500,000 H-1B visa records.\nApplied data normalization, aggregation, and clustering techniques.\nInvestigated geographic and sectoral patterns in wage structures and employer concentration.\nDeveloped an interactive Tableau dashboard for hypothesis-driven data exploration.\nInterpreted findings within a labor economics and regulatory policy context.\n\n\n\nTools and Methods\nData Preprocessing Clustering Exploratory Data Analysis Tableau Data Visualization"
+  },
+  {
+    "objectID": "projects.html#modeling-social-media-engagement-with-regularized-regression",
+    "href": "projects.html#modeling-social-media-engagement-with-regularized-regression",
+    "title": "Projects",
+    "section": "Modeling Social Media Engagement with Regularized Regression",
+    "text": "Modeling Social Media Engagement with Regularized Regression\nCourse-Based Research Project | Clark University\nOctober – December 2022\n\nProject Overview\nThis project investigated factors associated with social media engagement and evaluated regression-based approaches for engagement prediction.\n\n\nMethods and Contributions\n\nAnalyzed more than 100,000 Instagram post records.\nDeveloped data preprocessing and feature engineering workflows.\nCompared ordinary least squares, ridge regression, and robust regression models.\nEvaluated model performance and sensitivity to noise and multicollinearity.\nInterpreted regression coefficients to examine factors associated with user engagement.\n\n\n\nTools and Methods\nOLS Ridge Regression Robust Regression Feature Engineering Model Evaluation"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yilan Peng",
+    "section": "",
+    "text": "I am a Ph.D. student in Statistics at the University of Connecticut, with an interdisciplinary background in computer science and data analytics.\nMy research interests focus on statistical methodology and its applications to observational data, biostatistics, epidemiology, and public health.\nI am particularly interested in developing and applying statistical methods to address challenges arising from incomplete, heterogeneous, and imperfectly measured data."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Yilan Peng",
+    "section": "",
+    "text": "I am a Ph.D. student in Statistics at the University of Connecticut, with an interdisciplinary background in computer science and data analytics.\nMy research interests focus on statistical methodology and its applications to observational data, biostatistics, epidemiology, and public health.\nI am particularly interested in developing and applying statistical methods to address challenges arising from incomplete, heterogeneous, and imperfectly measured data."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Yilan Peng",
+    "section": "Research Interests",
+    "text": "Research Interests\n\nMissing data, nonresponse, and selection bias\nBayesian hierarchical modeling\nUncertainty quantification\nRecord linkage and measurement error\nCausal inference and heterogeneous treatment effects\nSpatiotemporal modeling"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Yilan Peng",
+    "section": "Education",
+    "text": "Education\nUniversity of Connecticut\nPh.D. in Statistics | 2026–Present\nClark University\nM.S. in Data Analytics | 2021–2023\nGuilin Institute of Information Technology\nB.Eng. in Computer Science and Technology | 2018–2020\nGuilin University of Aerospace Technology\nJunior College Diploma in Computer Applications Technology | 2015–2018"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research interests center on statistical methodology for analyzing complex observational data, with particular emphasis on incomplete data, uncertainty, and measurement challenges.\nI am interested in developing a deeper understanding of statistical methods that support reliable inference and their applications in biostatistics, epidemiology, and public health."
+  },
+  {
+    "objectID": "research.html#research-overview",
+    "href": "research.html#research-overview",
+    "title": "Research",
+    "section": "",
+    "text": "My research interests center on statistical methodology for analyzing complex observational data, with particular emphasis on incomplete data, uncertainty, and measurement challenges.\nI am interested in developing a deeper understanding of statistical methods that support reliable inference and their applications in biostatistics, epidemiology, and public health."
+  },
+  {
+    "objectID": "research.html#statistical-methodology",
+    "href": "research.html#statistical-methodology",
+    "title": "Research",
+    "section": "Statistical Methodology",
+    "text": "Statistical Methodology\n\nMissing Data and Selection Bias\n\nMissing data mechanisms, including missing not at random (MNAR)\nNonresponse and selection bias\nSensitivity analysis\nStatistical inference with incomplete data\n\n\n\nBayesian Hierarchical Modeling\n\nHierarchical statistical models\nBayesian inference\nUncertainty quantification\nModeling heterogeneous populations\n\n\n\nRecord Linkage and Measurement Error\n\nStatistical record linkage\nLinkage uncertainty\nMeasurement error\nInference with imperfectly observed data\n\n\n\nCausal Inference\n\nCausal inference with observational data\nConfounding and selection mechanisms\nHeterogeneous treatment effects\n\n\n\nSpatiotemporal Modeling\n\nSpatial and temporal dependence\nStatistical modeling of geographically distributed data\nPopulation-level variation"
+  },
+  {
+    "objectID": "research.html#application-areas",
+    "href": "research.html#application-areas",
+    "title": "Research",
+    "section": "Application Areas",
+    "text": "Application Areas\n\nBiostatistics\nEpidemiology\nPublic health\nObservational data analysis\nPopulation health research"
+  },
+  {
+    "objectID": "research.html#research-collaboration",
+    "href": "research.html#research-collaboration",
+    "title": "Research",
+    "section": "Research Collaboration",
+    "text": "Research Collaboration\nI am interested in opportunities to contribute to collaborative research involving statistical methodology, data analysis, and reproducible research.\nI welcome inquiries regarding research collaborations and research assistantship opportunities."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "My curriculum vitae provides an overview of my academic background, research interests, research and academic projects, statistical and technical skills, and honors.\n\n Download CV (PDF)\n Open PDF in New Tab"
+  }
+]
