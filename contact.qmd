@@ -1,3 +1,44 @@
+
 ---
 title: "Contact"
 ---
+
+I welcome inquiries regarding research collaboration, academic opportunities, and statistical research.
+
+---
+
+## Contact Information
+
+::: {.contact-item}
+
+### {{< bi envelope >}} Email
+
+[yilan.peng@uconn.edu](mailto:yilan.peng@uconn.edu)
+
+:::
+
+::: {.contact-item}
+
+### {{< bi building >}} Academic Affiliation
+
+Department of Statistics  
+University of Connecticut  
+Storrs, CT, USA
+
+:::
+
+::: {.contact-item}
+
+### {{< bi github >}} GitHub
+
+[github.com/Yilan-Peng](https://github.com/Yilan-Peng)
+
+:::
+
+---
+
+## Academic and Research Inquiries
+
+I am interested in opportunities for research collaboration, research assistantships, and academic engagement in statistics, biostatistics, epidemiology, and related fields.
+
+Please feel free to contact me by email.
