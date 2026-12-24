@@ -330,3 +330,41 @@ hr {
   font-weight: 500;
   line-height: 1.5;
 }
+
+/* ========================================
+   Contact Page
+   ======================================== */
+
+.contact-item {
+  padding: 1.2rem 1.5rem;
+  margin: 1.2rem 0;
+  background-color: #f7f9fb;
+  border-left: 3px solid #10263E;
+  border-radius: 4px;
+}
+
+.contact-item h3 {
+  color: #10263E;
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+.contact-item p {
+  margin-bottom: 0;
+  line-height: 1.8;
+}
+
+.contact-item a {
+  color: #24649B;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.contact-item .bi {
+  margin-right: 0.4rem;
+}

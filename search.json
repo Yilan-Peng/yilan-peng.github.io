@@ -1,5 +1,26 @@
 [
   {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I welcome inquiries regarding research collaboration, academic opportunities, and statistical research."
+  },
+  {
+    "objectID": "contact.html#contact-information",
+    "href": "contact.html#contact-information",
+    "title": "Contact",
+    "section": "Contact Information",
+    "text": "Contact Information\n\n Email\nyilan.peng@uconn.edu\n\n\n Academic Affiliation\nDepartment of Statistics\nUniversity of Connecticut\nStorrs, CT, USA\n\n\n GitHub\ngithub.com/Yilan-Peng"
+  },
+  {
+    "objectID": "contact.html#academic-and-research-inquiries",
+    "href": "contact.html#academic-and-research-inquiries",
+    "title": "Contact",
+    "section": "Academic and Research Inquiries",
+    "text": "Academic and Research Inquiries\nI am interested in opportunities for research collaboration, research assistantships, and academic engagement in statistics, biostatistics, epidemiology, and related fields.\nPlease feel free to contact me by email."
+  },
+  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
