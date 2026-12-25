@@ -21,13 +21,19 @@ about:
 
 ## About Me
 
+::: {.academic-intro}
+
 I am a Ph.D. student in Statistics at the University of Connecticut, with an interdisciplinary background in computer science and data analytics.
 
 My research interests focus on statistical methodology and its applications to observational data, biostatistics, epidemiology, and public health.
 
 I am particularly interested in developing and applying statistical methods to address challenges arising from incomplete, heterogeneous, and imperfectly measured data.
 
+:::
+
 ## Research Interests
+
+::: {.research-interests}
 
 - Missing data, nonresponse, and selection bias
 - Bayesian hierarchical modeling
@@ -36,16 +42,52 @@ I am particularly interested in developing and applying statistical methods to a
 - Causal inference and heterogeneous treatment effects
 - Spatiotemporal modeling
 
+:::
+
+[Explore my research →](research.qmd){.academic-more-link}
+
 ## Education
 
-**University of Connecticut**  
-Ph.D. in Statistics | 2026–Present
+:::: {.education-timeline}
 
-**Clark University**  
-M.S. in Data Analytics | 2021–2023
+::: {.education-item}
 
-**Guilin Institute of Information Technology**  
-B.Eng. in Computer Science and Technology | 2018–2020
+**University of Connecticut**
 
-**Guilin University of Aerospace Technology**  
-Junior College Diploma in Computer Applications Technology | 2015–2018
+Ph.D. in Statistics
+
+[2026–Present]{.education-date}
+
+:::
+
+::: {.education-item}
+
+**Clark University**
+
+M.S. in Data Analytics
+
+[2021–2023]{.education-date}
+
+:::
+
+::: {.education-item}
+
+**Guilin Institute of Information Technology**
+
+B.Eng. in Computer Science and Technology
+
+[2018–2020]{.education-date}
+
+:::
+
+::: {.education-item}
+
+**Guilin University of Aerospace Technology**
+
+Junior College Diploma in Computer Applications Technology
+
+[2015–2018]{.education-date}
+
+:::
+
+::::

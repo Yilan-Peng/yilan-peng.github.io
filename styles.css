@@ -430,3 +430,130 @@ hr {
     transition: none;
   }
 }
+
+/* ==================================================
+   13. Homepage Refinement
+   ================================================== */
+
+/* Academic Introduction */
+
+.academic-intro {
+  line-height: 1.75;
+}
+
+.academic-intro p:last-child {
+  margin-bottom: 0;
+}
+
+/* Research Interests */
+
+.research-interests ul {
+  padding-left: 1.25rem;
+  margin-top: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.research-interests li {
+  padding-left: 0.2rem;
+  margin-bottom: 0.45rem;
+}
+
+.research-interests li::marker {
+  color: var(--academic-blue);
+}
+
+/* Research Navigation */
+
+.academic-more-link {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--academic-blue);
+  text-decoration: none;
+}
+
+.academic-more-link:hover {
+  color: var(--academic-navy);
+  text-decoration: underline;
+}
+
+/* Education Timeline */
+
+.education-timeline {
+  border-left: 2px solid var(--academic-border);
+  margin: 1.5rem 0 1.5rem 5px;
+  padding-left: 1.5rem;
+}
+
+.education-item {
+  position: relative;
+  margin-bottom: 1.6rem;
+}
+
+.education-item:last-child {
+  margin-bottom: 0;
+}
+
+.education-item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.5rem - 6px);
+  top: 0.55rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--academic-navy);
+  box-shadow: 0 0 0 4px var(--academic-background);
+}
+
+.education-item p {
+  margin-bottom: 0.15rem;
+  line-height: 1.6;
+}
+
+.education-item strong {
+  color: var(--academic-navy);
+  font-weight: 600;
+}
+
+.education-date {
+  color: var(--academic-muted);
+  font-size: 0.85rem;
+}
+
+/* Homepage Social Links */
+
+.quarto-about-trestles .about-links {
+  gap: 0.6rem;
+}
+
+.quarto-about-trestles .about-link {
+  transition: background-color 0.15s ease,
+              border-color 0.15s ease;
+}
+
+.quarto-about-trestles .about-link:hover {
+  background-color: var(--academic-soft-blue);
+  border-color: var(--academic-blue);
+}
+
+/* Homepage Mobile Refinement */
+
+@media (max-width: 768px) {
+
+  .academic-intro {
+    line-height: 1.65;
+  }
+
+  .education-timeline {
+    padding-left: 1.2rem;
+  }
+
+  .education-item::before {
+    left: calc(-1.2rem - 6px);
+  }
+
+  .education-item {
+    margin-bottom: 1.25rem;
+  }
+}
