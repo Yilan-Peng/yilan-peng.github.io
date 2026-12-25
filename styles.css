@@ -653,3 +653,109 @@ hr {
     line-height: 1.65;
   }
 }
+
+
+/* ==================================================
+   Projects Page — Academic Research Portfolio
+   ================================================== */
+
+.project-card {
+  background-color: var(--academic-background);
+  border: 1px solid var(--academic-border);
+  border-radius: 8px;
+  padding: 1.75rem;
+  margin: 1.75rem 0 2rem;
+}
+
+.project-card h2 {
+  color: var(--academic-navy);
+  font-size: 1.5rem;
+  font-weight: 650;
+  line-height: 1.4;
+  margin-top: 0;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.project-meta {
+  color: var(--academic-navy-light);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.project-meta p {
+  margin-bottom: 0;
+}
+
+.project-date {
+  color: var(--academic-muted);
+  font-size: 0.9rem;
+  font-weight: 400;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--academic-border);
+}
+
+.project-date p {
+  margin-bottom: 0;
+}
+
+.project-card h3 {
+  color: var(--academic-navy);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.project-card ul {
+  padding-left: 1.25rem;
+}
+
+.project-card li {
+  margin-bottom: 0.45rem;
+}
+
+.project-card li::marker {
+  color: var(--academic-blue);
+}
+
+.project-card .method-tags {
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+}
+
+.project-card .method-tags p {
+  margin-bottom: 0;
+}
+
+
+/* Projects — Responsive Layout */
+
+@media (max-width: 768px) {
+  .project-card {
+    padding: 1.25rem;
+    margin: 1.25rem 0;
+  }
+
+  .project-card h2 {
+    font-size: 1.3rem;
+  }
+
+  .project-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .project-meta,
+  .project-date {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .project-card {
+    padding: 1rem;
+  }
+}
