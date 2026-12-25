@@ -557,3 +557,99 @@ hr {
     margin-bottom: 1.25rem;
   }
 }
+
+/* ==================================================
+   14. Research Page Refinement
+   ================================================== */
+
+/* Research Overview */
+
+.research-overview {
+  background-color: var(--academic-light);
+  border-left: 3px solid var(--academic-navy);
+  border-radius: 4px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.25rem 0 2rem;
+  line-height: 1.75;
+}
+
+.research-overview p:last-child {
+  margin-bottom: 0;
+}
+
+/* Research Methodology Areas */
+
+.research-area {
+  background-color: var(--academic-background);
+  border: 1px solid var(--academic-border);
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.25rem 0;
+}
+
+.research-area h3 {
+  color: var(--academic-navy);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 0.85rem;
+}
+
+.research-area ul {
+  padding-left: 1.25rem;
+  margin-bottom: 0;
+}
+
+.research-area li {
+  padding-left: 0.15rem;
+  margin-bottom: 0.4rem;
+  line-height: 1.65;
+}
+
+.research-area li:last-child {
+  margin-bottom: 0;
+}
+
+.research-area li::marker {
+  color: var(--academic-blue);
+}
+
+/* Research Collaboration */
+
+.research-collaboration {
+  margin-top: 1.25rem;
+  line-height: 1.75;
+}
+
+.research-collaboration .btn {
+  margin-top: 0.4rem;
+}
+
+.research-collaboration .bi,
+.research-collaboration svg {
+  margin-right: 6px;
+  vertical-align: -0.125em;
+}
+
+/* Research Mobile Refinement */
+
+@media (max-width: 768px) {
+
+  .research-overview {
+    padding: 1rem 1.1rem;
+    line-height: 1.65;
+  }
+
+  .research-area {
+    padding: 1rem 1.1rem;
+    margin: 1rem 0;
+  }
+
+  .research-area h3 {
+    font-size: 1.1rem;
+  }
+
+  .research-collaboration {
+    line-height: 1.65;
+  }
+}

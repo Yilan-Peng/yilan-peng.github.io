@@ -1,15 +1,24 @@
 
 ---
 title: "Research"
+toc: true
+toc-depth: 2
+toc-title: "On this page"
 ---
 
 ## Research Overview
+
+::: {.research-overview}
 
 My research interests center on statistical methodology for analyzing complex observational data, with particular emphasis on incomplete data, uncertainty, and measurement challenges.
 
 I am interested in developing a deeper understanding of statistical methods that support reliable inference and their applications in biostatistics, epidemiology, and public health.
 
+:::
+
 ## Statistical Methodology
+
+::: {.research-area}
 
 ### Missing Data and Selection Bias
 
@@ -18,12 +27,20 @@ I am interested in developing a deeper understanding of statistical methods that
 - Sensitivity analysis
 - Statistical inference with incomplete data
 
+:::
+
+::: {.research-area}
+
 ### Bayesian Hierarchical Modeling
 
 - Hierarchical statistical models
 - Bayesian inference
 - Uncertainty quantification
 - Modeling heterogeneous populations
+
+:::
+
+::: {.research-area}
 
 ### Record Linkage and Measurement Error
 
@@ -32,11 +49,19 @@ I am interested in developing a deeper understanding of statistical methods that
 - Measurement error
 - Inference with imperfectly observed data
 
+:::
+
+::: {.research-area}
+
 ### Causal Inference
 
 - Causal inference with observational data
 - Confounding and selection mechanisms
 - Heterogeneous treatment effects
+
+:::
+
+::: {.research-area}
 
 ### Spatiotemporal Modeling
 
@@ -44,16 +69,28 @@ I am interested in developing a deeper understanding of statistical methods that
 - Statistical modeling of geographically distributed data
 - Population-level variation
 
+:::
+
 ## Application Areas
 
-- Biostatistics
-- Epidemiology
-- Public health
-- Observational data analysis
-- Population health research
+::: {.method-tags}
+
+[Biostatistics]{.method-tag}
+[Epidemiology]{.method-tag}
+[Public Health]{.method-tag}
+[Observational Data Analysis]{.method-tag}
+[Population Health Research]{.method-tag}
+
+:::
 
 ## Research Collaboration
+
+::: {.research-collaboration}
 
 I am interested in opportunities to contribute to collaborative research involving statistical methodology, data analysis, and reproducible research.
 
 I welcome inquiries regarding research collaborations and research assistantship opportunities.
+
+[{{< bi envelope >}} Contact Me](contact.qmd){.btn .btn-primary}
+
+:::
