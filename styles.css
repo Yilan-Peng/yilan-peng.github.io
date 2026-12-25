@@ -1,12 +1,13 @@
-/* css styles */
 
 /* ==================================================
    Yilan Peng — Personal Academic Website
-   Global Stylesheet
+   Global Stylesheet V2.0
+   Modern Minimal Academic
    ================================================== */
 
 
-/* 01. Design Variables */
+/* 01. Design Variables
+   ================================================== */
 
 :root {
   --academic-navy: #10263e;
@@ -18,23 +19,30 @@
   --academic-light: #f8fafc;
   --academic-border: #e2e8f0;
   --academic-soft-blue: #eff6ff;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --transition: 0.18s ease;
 }
 
 
-/* 02. Global Typography */
+/* 02. Global Typography
+   ================================================== */
 
 body {
   font-family: -apple-system, BlinkMacSystemFont,
     "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   font-size: 17px;
-  line-height: 1.75;
+  line-height: 1.7;
   color: var(--academic-text);
   background-color: var(--academic-background);
   -webkit-font-smoothing: antialiased;
 }
 
 p {
-  margin-bottom: 1.15rem;
+  margin-bottom: 1.1rem;
 }
 
 h1, h2, h3, h4 {
@@ -56,28 +64,41 @@ h2 {
 
 h3 {
   font-size: 1.25rem;
-  margin-top: 1.6rem;
+  margin-top: 1.5rem;
   margin-bottom: 0.75rem;
 }
 
 li {
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.35rem;
+}
+
+strong {
+  font-weight: 650;
 }
 
 
-/* 03. Links */
+/* 03. Links
+   ================================================== */
 
 a {
   color: var(--academic-blue);
   text-underline-offset: 3px;
+  transition: color var(--transition);
 }
 
 a:hover {
   color: var(--academic-navy);
 }
 
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--academic-blue);
+  outline-offset: 3px;
+}
 
-/* 04. Navigation Bar */
+
+/* 04. Navigation Bar
+   ================================================== */
 
 .navbar {
   background-color: var(--academic-navy);
@@ -94,7 +115,7 @@ a:hover {
 .navbar .nav-link {
   font-size: 0.95rem;
   font-weight: 500;
-  transition: opacity 0.15s ease;
+  transition: opacity var(--transition);
 }
 
 .navbar .nav-link:hover {
@@ -102,47 +123,69 @@ a:hover {
 }
 
 
-/* 05. Homepage */
+/* 05. Homepage — Academic Profile
+   ================================================== */
 
 .quarto-about-trestles .about-entity {
-  padding-top: 1rem;
+  padding-top: 0.5rem;
 }
 
-.quarto-about-trestles .about-contents {
-  line-height: 1.75;
+.quarto-about-trestles .about-image {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1.25rem;
+  border-radius: var(--radius-md);
 }
 
 .about-entity .title {
   font-weight: 700;
   color: var(--academic-navy);
+  letter-spacing: -0.025em;
 }
 
 .quarto-about-trestles .subtitle {
+  white-space: pre-line;
   font-size: 1rem;
-  line-height: 1.7;
-  color: #59636e;
+  line-height: 1.65;
+  color: var(--academic-muted);
   text-align: center;
+}
+
+.quarto-about-trestles .about-links {
+  margin-top: 1rem;
+  gap: 0.5rem;
 }
 
 .about-entity .about-link {
   border: 1px solid var(--academic-border);
-  border-radius: 6px;
-  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  padding: 8px 14px;
   color: var(--academic-navy);
-  transition: background-color 0.15s ease;
+  font-size: 0.9rem;
+  transition: background-color var(--transition),
+              border-color var(--transition);
 }
 
 .about-entity .about-link:hover {
   background-color: var(--academic-soft-blue);
+  border-color: var(--academic-blue);
+}
+
+.quarto-about-trestles .about-contents {
+  line-height: 1.7;
 }
 
 
-/* 06. Buttons */
+/* 06. Buttons
+   ================================================== */
 
 .btn {
-  border-radius: 6px;
+  border-radius: var(--radius-md);
   font-weight: 500;
   padding: 10px 18px;
+  transition: background-color var(--transition),
+              border-color var(--transition),
+              color var(--transition);
 }
 
 .btn-primary {
@@ -170,47 +213,127 @@ a:hover {
 }
 
 
-/* 07. CV Page */
+/* 07. CV Page
+   ================================================== */
 
 .cv-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 12px;
-  margin-top: 24px;
-  margin-bottom: 24px;
+  margin: 24px 0;
 }
 
 .cv-actions p {
   margin: 0;
 }
 
-.cv-actions .bi {
-  margin-right: 6px;
-}
-
+.cv-actions .bi,
 .cv-actions svg {
   margin-right: 6px;
   vertical-align: -0.125em;
 }
 
 
-/* 08. Research and Project Tags */
+/* 08. Research and Project Method Tags
+   ================================================== */
+
+.method-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 20px;
+}
+
+.method-tags p {
+  margin-bottom: 0;
+}
 
 .method-tag {
   display: inline-block;
-  background-color: var(--academic-soft-blue);
-  color: var(--academic-navy-light);
-  border: 1px solid #dbeafe;
-  border-radius: 5px;
-  padding: 3px 10px;
+  padding: 5px 12px;
   margin: 3px 4px 3px 0;
+  background-color: #edf2f7;
+  color: var(--academic-navy-light);
+  border: 1px solid #d5dfe9;
+  border-radius: var(--radius-md);
   font-size: 0.85rem;
   font-weight: 500;
+  line-height: 1.5;
 }
 
 
-/* 09. Horizontal Dividers */
+/* 09. Research and Project Components
+   ================================================== */
+
+.research-card,
+.project-card {
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  background-color: var(--academic-light);
+  border: 1px solid var(--academic-border);
+  border-radius: var(--radius-lg);
+}
+
+.research-card h2,
+.research-card h3,
+.project-card h2,
+.project-card h3 {
+  margin-top: 0;
+}
+
+.project-meta {
+  color: var(--academic-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.project-card {
+  border-left: 3px solid var(--academic-navy);
+}
+
+
+/* 10. Contact Page
+   ================================================== */
+
+.contact-item {
+  padding: 1.2rem 1.5rem;
+  margin: 1.2rem 0;
+  background-color: var(--academic-light);
+  border-left: 3px solid var(--academic-navy);
+  border-radius: var(--radius-sm);
+}
+
+.contact-item h3 {
+  color: var(--academic-navy);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+.contact-item p {
+  margin-bottom: 0;
+  line-height: 1.8;
+}
+
+.contact-item a {
+  color: var(--academic-blue);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.contact-item .bi {
+  margin-right: 0.4rem;
+}
+
+
+/* 11. Horizontal Dividers
+   ================================================== */
 
 hr {
   border: 0;
@@ -220,7 +343,8 @@ hr {
 }
 
 
-/* 10. Table of Contents */
+/* 12. Table of Contents
+   ================================================== */
 
 #TOC {
   font-size: 0.85rem;
@@ -233,19 +357,19 @@ hr {
 }
 
 
-/* 11. Footer */
+/* 13. Footer
+   ================================================== */
 
 .nav-footer {
   background-color: var(--academic-light);
   border-top: 1px solid var(--academic-border);
   color: var(--academic-muted);
   font-size: 0.85rem;
-  padding-top: 1.2rem;
-  padding-bottom: 1.2rem;
 }
 
 
-/* 12. Responsive Layout */
+/* 14. Responsive Layout
+   ================================================== */
 
 @media (max-width: 768px) {
 
@@ -265,6 +389,15 @@ hr {
   h3 {
     font-size: 1.15rem;
   }
+
+  .research-card,
+  .project-card {
+    padding: 1.15rem;
+  }
+
+  .contact-item {
+    padding: 1rem 1.2rem;
+  }
 }
 
 @media (max-width: 576px) {
@@ -276,79 +409,436 @@ hr {
 
   .about-entity .about-link {
     width: 100%;
+    justify-content: center;
+  }
+
+  .method-tag {
+    font-size: 0.8rem;
   }
 }
 
-/* ===================================
-   Home Page — Academic Profile
-   =================================== */
 
-.quarto-about-trestles .about-entity {
-  padding-top: 0.5rem;
+/* 15. Reduced Motion Accessibility
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  a,
+  .btn,
+  .navbar .nav-link,
+  .about-entity .about-link {
+    transition: none;
+  }
 }
 
-.quarto-about-trestles .about-image {
-  max-width: 100%;
-  height: auto;
-  margin-bottom: 1.25rem;
-}
+/* ==================================================
+   13. Homepage Refinement
+   ================================================== */
 
-.quarto-about-trestles .subtitle {
-  white-space: pre-line;
-  font-size: 1rem;
-  line-height: 1.7;
-  color: #59636e;
-}
+/* Academic Introduction */
 
-.quarto-about-trestles .about-links {
-  margin-top: 1.25rem;
-}
-
-.quarto-about-trestles .about-contents {
+.academic-intro {
   line-height: 1.75;
 }
 
-/* ===================================
-   Projects — Method Tags
-   =================================== */
+.academic-intro p:last-child {
+  margin-bottom: 0;
+}
 
-.method-tags {
+/* Research Interests */
+
+.research-interests ul {
+  padding-left: 1.25rem;
+  margin-top: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.research-interests li {
+  padding-left: 0.2rem;
+  margin-bottom: 0.45rem;
+}
+
+.research-interests li::marker {
+  color: var(--academic-blue);
+}
+
+/* Research Navigation */
+
+.academic-more-link {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--academic-blue);
+  text-decoration: none;
+}
+
+.academic-more-link:hover {
+  color: var(--academic-navy);
+  text-decoration: underline;
+}
+
+/* Education Timeline */
+
+.education-timeline {
+  border-left: 2px solid var(--academic-border);
+  margin: 1.5rem 0 1.5rem 5px;
+  padding-left: 1.5rem;
+}
+
+.education-item {
+  position: relative;
+  margin-bottom: 1.6rem;
+}
+
+.education-item:last-child {
+  margin-bottom: 0;
+}
+
+.education-item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.5rem - 6px);
+  top: 0.55rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--academic-navy);
+  box-shadow: 0 0 0 4px var(--academic-background);
+}
+
+.education-item p {
+  margin-bottom: 0.15rem;
+  line-height: 1.6;
+}
+
+.education-item strong {
+  color: var(--academic-navy);
+  font-weight: 600;
+}
+
+.education-date {
+  color: var(--academic-muted);
+  font-size: 0.85rem;
+}
+
+/* Homepage Social Links */
+
+.quarto-about-trestles .about-links {
+  gap: 0.6rem;
+}
+
+.quarto-about-trestles .about-link {
+  transition: background-color 0.15s ease,
+              border-color 0.15s ease;
+}
+
+.quarto-about-trestles .about-link:hover {
+  background-color: var(--academic-soft-blue);
+  border-color: var(--academic-blue);
+}
+
+/* Homepage Mobile Refinement */
+
+@media (max-width: 768px) {
+
+  .academic-intro {
+    line-height: 1.65;
+  }
+
+  .education-timeline {
+    padding-left: 1.2rem;
+  }
+
+  .education-item::before {
+    left: calc(-1.2rem - 6px);
+  }
+
+  .education-item {
+    margin-bottom: 1.25rem;
+  }
+}
+
+/* ==================================================
+   14. Research Page Refinement
+   ================================================== */
+
+/* Research Overview */
+
+.research-overview {
+  background-color: var(--academic-light);
+  border-left: 3px solid var(--academic-navy);
+  border-radius: 4px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.25rem 0 2rem;
+  line-height: 1.75;
+}
+
+.research-overview p:last-child {
+  margin-bottom: 0;
+}
+
+/* Research Methodology Areas */
+
+.research-area {
+  background-color: var(--academic-background);
+  border: 1px solid var(--academic-border);
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.25rem 0;
+}
+
+.research-area h3 {
+  color: var(--academic-navy);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 0.85rem;
+}
+
+.research-area ul {
+  padding-left: 1.25rem;
+  margin-bottom: 0;
+}
+
+.research-area li {
+  padding-left: 0.15rem;
+  margin-bottom: 0.4rem;
+  line-height: 1.65;
+}
+
+.research-area li:last-child {
+  margin-bottom: 0;
+}
+
+.research-area li::marker {
+  color: var(--academic-blue);
+}
+
+/* Research Collaboration */
+
+.research-collaboration {
+  margin-top: 1.25rem;
+  line-height: 1.75;
+}
+
+.research-collaboration .btn {
+  margin-top: 0.4rem;
+}
+
+.research-collaboration .bi,
+.research-collaboration svg {
+  margin-right: 6px;
+  vertical-align: -0.125em;
+}
+
+/* Research Mobile Refinement */
+
+@media (max-width: 768px) {
+
+  .research-overview {
+    padding: 1rem 1.1rem;
+    line-height: 1.65;
+  }
+
+  .research-area {
+    padding: 1rem 1.1rem;
+    margin: 1rem 0;
+  }
+
+  .research-area h3 {
+    font-size: 1.1rem;
+  }
+
+  .research-collaboration {
+    line-height: 1.65;
+  }
+}
+
+
+/* ==================================================
+   Projects Page — Academic Research Portfolio
+   ================================================== */
+
+.project-card {
+  background-color: var(--academic-background);
+  border: 1px solid var(--academic-border);
+  border-radius: 8px;
+  padding: 1.75rem;
+  margin: 1.75rem 0 2rem;
+}
+
+.project-card h2 {
+  color: var(--academic-navy);
+  font-size: 1.5rem;
+  font-weight: 650;
+  line-height: 1.4;
+  margin-top: 0;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.project-meta {
+  color: var(--academic-navy-light);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.project-meta p {
+  margin-bottom: 0;
+}
+
+.project-date {
+  color: var(--academic-muted);
+  font-size: 0.9rem;
+  font-weight: 400;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--academic-border);
+}
+
+.project-date p {
+  margin-bottom: 0;
+}
+
+.project-card h3 {
+  color: var(--academic-navy);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.project-card ul {
+  padding-left: 1.25rem;
+}
+
+.project-card li {
+  margin-bottom: 0.45rem;
+}
+
+.project-card li::marker {
+  color: var(--academic-blue);
+}
+
+.project-card .method-tags {
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+}
+
+.project-card .method-tags p {
+  margin-bottom: 0;
+}
+
+
+/* Projects — Responsive Layout */
+
+@media (max-width: 768px) {
+  .project-card {
+    padding: 1.25rem;
+    margin: 1.25rem 0;
+  }
+
+  .project-card h2 {
+    font-size: 1.3rem;
+  }
+
+  .project-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .project-meta,
+  .project-date {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .project-card {
+    padding: 1rem;
+  }
+}
+
+
+/* ==================================================
+   CV Page — Academic Curriculum Vitae
+   ================================================== */
+
+.cv-intro {
+  line-height: 1.75;
+  margin-bottom: 1.25rem;
+}
+
+.cv-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin: 12px 0 20px;
+  align-items: center;
+  gap: 12px;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
 }
 
-.method-tag {
-  display: inline-block;
-  padding: 5px 12px;
-  background-color: #edf2f7;
-  color: #284661;
-  border: 1px solid #d5dfe9;
-  border-radius: 6px;
-  font-size: 0.85rem;
+.cv-actions .btn {
+  font-size: 0.95rem;
   font-weight: 500;
-  line-height: 1.5;
+  padding: 10px 18px;
 }
 
-/* ========================================
-   Contact Page
-   ======================================== */
+.cv-preview {
+  width: 100%;
+  margin-top: 1rem;
+  border: 1px solid var(--academic-border);
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--academic-light);
+}
+
+.cv-frame {
+  display: block;
+  width: 100%;
+  height: 1100px;
+  border: 0;
+}
+
+.cv-preview-note {
+  color: var(--academic-muted);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-top: 0.85rem;
+}
+
+
+/* ==================================================
+   Contact Page — Academic Communication
+   ================================================== */
+
+.contact-intro {
+  line-height: 1.75;
+  margin-bottom: 1.75rem;
+}
 
 .contact-item {
-  padding: 1.2rem 1.5rem;
-  margin: 1.2rem 0;
-  background-color: #f7f9fb;
-  border-left: 3px solid #10263E;
-  border-radius: 4px;
+  padding: 1.4rem 1.6rem;
+  margin: 1rem 0;
+  background-color: var(--academic-background);
+  border: 1px solid var(--academic-border);
+  border-radius: 8px;
 }
 
 .contact-item h3 {
-  color: #10263E;
+  color: var(--academic-navy);
   font-size: 1.15rem;
   font-weight: 600;
   margin-top: 0;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.8rem;
+}
+
+.contact-item h3 .bi,
+.contact-item h3 svg {
+  color: var(--academic-navy);
+  margin-right: 0.45rem;
+  vertical-align: -0.125em;
 }
 
 .contact-item p {
@@ -357,14 +847,65 @@ hr {
 }
 
 .contact-item a {
-  color: #24649B;
+  color: var(--academic-blue);
   text-decoration: none;
+  overflow-wrap: anywhere;
 }
 
 .contact-item a:hover {
   text-decoration: underline;
 }
 
-.contact-item .bi {
-  margin-right: 0.4rem;
+.contact-inquiries {
+  line-height: 1.75;
+}
+
+.contact-inquiries .btn {
+  margin-top: 0.5rem;
+}
+
+.contact-inquiries .btn:hover {
+  color: #ffffff;
+}
+
+
+/* ==================================================
+   CV & Contact — Responsive Layout
+   ================================================== */
+
+@media (max-width: 768px) {
+  .cv-frame {
+    height: 800px;
+  }
+
+  .contact-item {
+    padding: 1.2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .cv-frame {
+    height: 600px;
+  }
+
+  .cv-actions {
+    gap: 10px;
+  }
+
+  .cv-actions p,
+  .cv-actions .btn {
+    width: 100%;
+  }
+
+  .contact-item {
+    padding: 1rem;
+  }
+
+  .contact-item h3 {
+    font-size: 1.05rem;
+  }
+
+  .contact-inquiries .btn {
+    width: 100%;
+  }
 }
