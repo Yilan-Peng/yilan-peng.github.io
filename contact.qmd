@@ -1,11 +1,9 @@
-
 ---
 title: "Contact"
+toc: false
 ---
 
 I welcome inquiries regarding research collaboration, academic opportunities, and statistical research.
-
----
 
 ## Contact Information
 
@@ -35,10 +33,14 @@ Storrs, CT, USA
 
 :::
 
----
-
 ## Academic and Research Inquiries
+
+::: {.contact-inquiries}
 
 I am interested in opportunities for research collaboration, research assistantships, and academic engagement in statistics, biostatistics, epidemiology, and related fields.
 
 Please feel free to contact me by email.
+
+[{{< bi envelope >}} Send an Email](mailto:yilan.peng@uconn.edu){.btn .btn-primary}
+
+:::

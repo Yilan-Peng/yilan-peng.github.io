@@ -759,3 +759,153 @@ hr {
     padding: 1rem;
   }
 }
+
+
+/* ==================================================
+   CV Page — Academic Curriculum Vitae
+   ================================================== */
+
+.cv-intro {
+  line-height: 1.75;
+  margin-bottom: 1.25rem;
+}
+
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.cv-actions .btn {
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 10px 18px;
+}
+
+.cv-preview {
+  width: 100%;
+  margin-top: 1rem;
+  border: 1px solid var(--academic-border);
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--academic-light);
+}
+
+.cv-frame {
+  display: block;
+  width: 100%;
+  height: 1100px;
+  border: 0;
+}
+
+.cv-preview-note {
+  color: var(--academic-muted);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-top: 0.85rem;
+}
+
+
+/* ==================================================
+   Contact Page — Academic Communication
+   ================================================== */
+
+.contact-intro {
+  line-height: 1.75;
+  margin-bottom: 1.75rem;
+}
+
+.contact-item {
+  padding: 1.4rem 1.6rem;
+  margin: 1rem 0;
+  background-color: var(--academic-background);
+  border: 1px solid var(--academic-border);
+  border-radius: 8px;
+}
+
+.contact-item h3 {
+  color: var(--academic-navy);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+}
+
+.contact-item h3 .bi,
+.contact-item h3 svg {
+  color: var(--academic-navy);
+  margin-right: 0.45rem;
+  vertical-align: -0.125em;
+}
+
+.contact-item p {
+  margin-bottom: 0;
+  line-height: 1.8;
+}
+
+.contact-item a {
+  color: var(--academic-blue);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.contact-inquiries {
+  line-height: 1.75;
+}
+
+.contact-inquiries .btn {
+  margin-top: 0.5rem;
+}
+
+.contact-inquiries .btn:hover {
+  color: #ffffff;
+}
+
+
+/* ==================================================
+   CV & Contact — Responsive Layout
+   ================================================== */
+
+@media (max-width: 768px) {
+  .cv-frame {
+    height: 800px;
+  }
+
+  .contact-item {
+    padding: 1.2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .cv-frame {
+    height: 600px;
+  }
+
+  .cv-actions {
+    gap: 10px;
+  }
+
+  .cv-actions p,
+  .cv-actions .btn {
+    width: 100%;
+  }
+
+  .contact-item {
+    padding: 1rem;
+  }
+
+  .contact-item h3 {
+    font-size: 1.05rem;
+  }
+
+  .contact-inquiries .btn {
+    width: 100%;
+  }
+}
