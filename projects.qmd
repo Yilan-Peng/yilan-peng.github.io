@@ -1,19 +1,25 @@
-
 ---
 title: "Projects"
+toc: true
+toc-title: "On this page"
+toc-depth: 2
 ---
 
-## Selected Research and Academic Projects
+## Selected Research and Academic Projects {.unlisted}
 
 The following projects reflect my interdisciplinary background in statistical analysis, data analytics, and computer science.
 
----
+:::: {.project-card}
 
 ## Behavioral and Demographic Determinants of Tobacco Use Among U.S. Young Adults
 
-**Course-Based Project | Clark University**
+::: {.project-meta}
+Course-Based Project | Clark University
+:::
 
-*March – May 2023*
+::: {.project-date}
+March – May 2023
+:::
 
 ### Project Overview
 
@@ -27,7 +33,6 @@ This project examined demographic and behavioral patterns of tobacco consumption
 - Conducted cohort-based stratification and temporal trend analyses.
 - Examined age-specific patterns of tobacco use and alternative tobacco product adoption.
 
-
 ### Tools and Methods
 
 ::: {.method-tags}
@@ -38,14 +43,19 @@ This project examined demographic and behavioral patterns of tobacco consumption
 [Trend Analysis]{.method-tag}
 :::
 
+::::
 
----
+:::: {.project-card}
 
 ## Analyzing Sector and Regional Disparities in H-1B Visa Applications
 
-**Independent Research Project | Clark University**
+::: {.project-meta}
+Independent Research Project | Clark University
+:::
 
-*October – December 2023*
+::: {.project-date}
+October – December 2023
+:::
 
 ### Project Overview
 
@@ -61,19 +71,27 @@ This independent research project investigated sectoral and geographic dispariti
 
 ### Tools and Methods
 
+::: {.method-tags}
 [Data Preprocessing]{.method-tag}
 [Clustering]{.method-tag}
 [Exploratory Data Analysis]{.method-tag}
 [Tableau]{.method-tag}
 [Data Visualization]{.method-tag}
+:::
 
----
+::::
+
+:::: {.project-card}
 
 ## Modeling Social Media Engagement with Regularized Regression
 
-**Course-Based Research Project | Clark University**
+::: {.project-meta}
+Course-Based Research Project | Clark University
+:::
 
-*October – December 2022*
+::: {.project-date}
+October – December 2022
+:::
 
 ### Project Overview
 
@@ -89,8 +107,12 @@ This project investigated factors associated with social media engagement and ev
 
 ### Tools and Methods
 
+::: {.method-tags}
 [OLS]{.method-tag}
 [Ridge Regression]{.method-tag}
 [Robust Regression]{.method-tag}
 [Feature Engineering]{.method-tag}
 [Model Evaluation]{.method-tag}
+:::
+
+::::
